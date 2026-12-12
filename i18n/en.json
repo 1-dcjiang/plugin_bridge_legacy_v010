@@ -1,0 +1,8 @@
+{
+  "entries.describeFlow.description": "Expand one flow step by step: which entry it calls, its parameter templates, timeout and failure policy.",
+  "entries.describeFlow.name": "Show flow",
+  "entries.listFlows.description": "List the flows defined in flows.toml, whether their plugins are installed, and any validation warnings.",
+  "entries.listFlows.name": "List flows",
+  "entries.runFlow.description": "Run one fixed flow in the order written in flows.toml; every step's target entry comes from the flow file, never from routing.",
+  "entries.runFlow.name": "Run flow"
+}
